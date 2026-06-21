@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Our Universe ❤️</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="sky">
+  <div id="stars"></div>
+  <div class="moon" id="moon"></div>
+  <div id="floatingHearts"></div>
+</div>
+<button id="musicToggle" class="icon-button" aria-label="Toggle background music">♫</button>
+<main id="app">
+  <section class="screen active" id="s1" data-step="1">
+    <div class="card hero">
+      <p class="eyebrow">🌌 Our Premium Love Experience</p>
+      <h1 class="names"><span>Saru</span><span class="heart">❤️</span><span>Prem</span></h1>
+      <p class="type-line">A private universe created just for you.</p>
+      <button class="cta" data-next="2">Enter Our Universe</button>
+    </div>
+  </section>
+  <section class="screen" id="s2" data-step="2">
+    <div class="card">
+      <p class="eyebrow">🔐 Love Lock</p>
+      <h2>Face ID Animation</h2>
+      <div class="scanner" id="scanner">
+        <video id="cameraPreview" autoplay muted playsinline></video>
+        <span></span>
+      </div>
+      <p id="faceStatus">Ready for verification...</p>
+      <div class="row">
+        <button id="verifyBtn">Start Face ID</button>
+        <button id="faceContinue" class="hidden">Continue</button>
+      </div>
+    </div>
+  </section>
+  <section class="screen" id="s3" data-step="3">
+    <div class="card">
+      <p class="eyebrow">❤️ Welcome</p>
+      <h2>Our Time Together</h2>
+      <p>Every second with you is my favorite memory.</p>
+      <div class="counter-grid">
+        <article><h3 id="daysTogether">0</h3><p>Days Together</p></article>
+        <article><h3 id="hoursTogether">0</h3><p>Hours</p></article>
+        <article><h3 id="minutesTogether">0</h3><p>Minutes</p></article>
+      </div>
+      <button class="cta" data-next="4">Begin Our Story</button>
+    </div>
+  </section>
+  <section class="screen" id="s4" data-step="4">
+    <div class="card">
+      <p class="eyebrow">📖 Our Story</p>
+      <div class="swipe-zone" id="storyZone">
+        <h2 id="storyTitle"></h2>
+        <p class="meta" id="storyDate"></p>
+        <p id="storyText"></p>
+      </div>
+      <div class="row">
+        <button id="storyPrev">←</button>
+        <button id="storyNext">→</button>
+      </div>
+      <button class="cta" data-next="5">Photo Memories</button>
+    </div>
+  </section>
+  <section class="screen" id="s5" data-step="5">
+    <div class="card">
+      <p class="eyebrow">📸 Memory Cards</p>
+      <div class="memory-bars" id="memoryBars"></div>
+      <div class="memory swipe-zone" id="memoryZone">
+        <div class="memory-photo" id="memoryPhoto"></div>
+        <h2 id="memoryTitle"></h2>
+        <p class="meta" id="memoryDate"></p>
+        <p id="memoryMessage"></p>
+      </div>
+      <div class="row">
+        <button id="memoryPrev">←</button>
+        <button id="memoryNext">→</button>
+      </div>
+      <button class="cta" data-next="6">Teasing Section</button>
+    </div>
+  </section>
+  <section class="screen" id="s6" data-step="6">
+    <div class="card">
+      <p class="eyebrow">😏 Teasing Section</p>
+      <div class="evidence-card swipe-zone" id="evidenceZone">
+        <h2 id="evidenceTitle"></h2>
+        <p id="evidenceText"></p>
+      </div>
+      <button id="evidenceNext">Next Evidence</button>
+      <button class="cta" data-next="7">27 Reasons</button>
+    </div>
+  </section>
+  <section class="screen" id="s7" data-step="7">
+    <div class="card">
+      <p class="eyebrow">💌 27 Reasons I Love You</p>
+      <button id="reasonButton" class="heart-button">❤️</button>
+      <p class="meta" id="reasonIndex">Tap the heart</p>
+      <p id="reasonText">A new reason will appear every time you tap.</p>
+      <button class="cta" data-next="8">Funny Quiz</button>
+    </div>
+  </section>
+  <section class="screen" id="s8" data-step="8">
+    <div class="card">
+      <p class="eyebrow">🎮 Funny Relationship Quiz</p>
+      <h2 id="quizQuestion"></h2>
+      <div class="options" id="quizOptions"></div>
+      <p id="quizFeedback"></p>
+      <p class="meta" id="quizProgress"></p>
+      <button id="quizContinue" class="hidden">Unlock Mini Game</button>
+    </div>
+  </section>
+  <section class="screen" id="s9" data-step="9">
+    <div class="card">
+      <p class="eyebrow">🎯 Mini Game</p>
+      <h2>Find the correct heart</h2>
+      <p>Only one heart unlocks unlimited hugs.</p>
+      <div class="game-grid" id="gameGrid"></div>
+      <p id="gameFeedback"></p>
+      <button id="gameContinue" class="hidden">Open Secret Video</button>
+    </div>
+  </section>
+  <section class="screen" id="s10" data-step="10">
+    <div class="card">
+      <p class="eyebrow">🎥 Hidden Video</p>
+      <h2>Unlocked for the one I love</h2>
+      <video controls preload="metadata" class="secret-video">
+        <source src="assets/secret-video.mp4" type="video/mp4">
+      </video>
+      <p class="meta">Replace <code>assets/secret-video.mp4</code> with your own montage.</p>
+      <button class="cta" data-next="11">Final Surprise</button>
+    </div>
+  </section>
+  <section class="screen" id="s11" data-step="11">
+    <div class="card final-card">
+      <p class="eyebrow">✨ Final Scene</p>
+      <p id="finalMessage" class="final-message"></p>
+      <div class="final-actions" id="finalActions">
+        <button id="yesBtn" class="yes-btn">YES</button>
+        <button id="noBtn" class="no-btn">NO</button>
+      </div>
+      <p id="yesMessage" class="hidden">Forever starts now. ❤️</p>
+    </div>
+  </section>
+</main>
+<div id="stepIndicator">Step 1 / 11</div>
+<div id="toast"></div>
+<audio id="bgMusic" loop preload="auto">
+  <source src="assets/Ammaadi.mp3" type="audio/mpeg">
+</audio>
+<script defer src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

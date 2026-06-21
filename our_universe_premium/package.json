@@ -1,0 +1,13 @@
+{
+  "name": "our_universe_premium",
+  "version": "1.0.0",
+  "description": "Cinematic romantic web app with full-screen scenes, fake Face ID unlock, memories, playful quiz, 100-reasons reveal, mini-game gate, hidden video, live time counter, and final surprise.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
